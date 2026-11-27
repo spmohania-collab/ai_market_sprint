@@ -1,0 +1,15 @@
+# Environment & secret keys
+.env
+.env.*
+*.key
+*.pem
+*secret*
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated CSV signal logs
+*.csv
